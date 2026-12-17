@@ -6,7 +6,7 @@
 
 [**Live platform**](https://meet.cyrenium.com) · **React + TypeScript** · **LiveKit** · **Docker / AWS EC2**
 
-![Cyrenium Live dashboard displayed inside a laptop](thumbnail-cyrenium-desk.jpg)
+![Cyrenium Live dashboard displayed inside a laptop](screenshots/thumbnail-cyrenium-desk.jpg)
 
 Most meeting demos stop when two people can see each other. **Cyrenium Live handles the full meeting lifecycle:** who can create a room, who can enter it, what hosts can control, what happens when someone disconnects, and what remains after the call ends.
 
@@ -22,25 +22,25 @@ Most meeting demos stop when two people can see each other. **Cyrenium Live hand
 
 Recurring meetings retain their intended **local time across daylight-saving changes**. Hosts can reschedule or cancel an individual occurrence without rewriting the entire series.
 
-![Meeting scheduling interface](cyrenium-live-schedule.jpg)
+![Meeting scheduling interface](screenshots/cyrenium-live-schedule.jpg)
 
 ### 02 / A meeting room built for actual use
 
 LiveKit powers real-time audio/video, screen sharing and chat. Hosts can mute, microphone-lock or remove participants. **Leave** and **End for everyone** are deliberately separate actions; reconnection doesn't silently destroy a session.
 
-![Live meeting with multiple participants](cyrenium-live-in-call.jpg)
+![Live meeting with multiple participants](screenshots/cyrenium-live-in-call.jpg)
 
-![Host moderation controls](cyrenium-live-moderation.jpg)
+![Host moderation controls](screenshots/cyrenium-live-moderation.jpg)
 
-[Recording controls](cyrenium-live-host-controls.jpg) · [Chat](cyrenium-live-call-chat.jpg) · [Meeting details](cyrenium-live-call-details.jpg)
+[Recording controls](screenshots/cyrenium-live-host-controls.jpg) · [Chat](screenshots/cyrenium-live-call-chat.jpg) · [Meeting details](screenshots/cyrenium-live-call-details.jpg)
 
 ### 03 / The call ends. The data doesn't disappear.
 
 Recordings are produced through **LiveKit Egress**, stored in **private S3-compatible object storage**, and played through short-lived signed URLs. Attendance consolidates reconnects and reports time present, participant role, attendance percentage and connection quality.
 
-![Recording library](cyrenium-live-recordings.jpg)
+![Recording library](screenshots/cyrenium-live-recordings.jpg)
 
-![Attendance report](cyrenium-live-attendance.jpg)
+![Attendance report](screenshots/cyrenium-live-attendance.jpg)
 
 ## Under the hood
 
