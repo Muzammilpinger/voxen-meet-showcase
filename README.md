@@ -1,4 +1,4 @@
-# Cyrenium Live
+# Voxen Meet
 
 ### Video meetings are the easy part. Building everything around them isn't.
 
@@ -6,9 +6,9 @@
 
 [**Live platform**](https://meet.cyrenium.com) · **React + TypeScript** · **LiveKit** · **Docker / AWS EC2**
 
-![Cyrenium Live dashboard displayed inside a laptop](screenshots/thumbnail-cyrenium-desk.jpg)
+![Voxen Meet dashboard displayed inside a laptop](screenshots/thumbnail-cyrenium-desk.jpg)
 
-Most meeting demos stop when two people can see each other. **Cyrenium Live handles the full meeting lifecycle:** who can create a room, who can enter it, what hosts can control, what happens when someone disconnects, and what remains after the call ends.
+Most meeting demos stop when two people can see each other. **Voxen Meet handles the full meeting lifecycle:** who can create a room, who can enter it, what hosts can control, what happens when someone disconnects, and what remains after the call ends.
 
 ## The experience
 
